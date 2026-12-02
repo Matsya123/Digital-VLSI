@@ -1,0 +1,5 @@
+# ModelSim generated files
+*.cr.mti
+*.mpf
+*.wlf
+work/
