@@ -1,0 +1,14 @@
+module enable_dff (
+    input clk,d,en,
+    output reg q
+);
+    always @(posedge clk) begin
+        if (en==1'b1) begin
+            q<=d;
+        end
+
+        else begin
+            q<=q;
+        end
+    end
+endmodule
